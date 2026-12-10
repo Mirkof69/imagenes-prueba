@@ -1,0 +1,28 @@
+PRUEBAS DEL FILTRO DE IMAGEN (qué debe pasar al pulsar «Analizar»)
+
+El filtro reconoce seis tipos de imagen: ecografía fetal, intraparto, de ovario,
+de útero, imagen que no es ecografía, e imagen ilegible. Si la imagen no sirve
+para el análisis elegido, NO se analiza y la pantalla dice el motivo y dónde
+analizarla.
+
+Pestaña «Ecografía» (obstétrica fetal):
+  A_cabeza_pixelada.png              -> rechazada: «Imagen borrosa o pixelada»
+  B_cabeza_borrosa.png               -> rechazada: «Imagen borrosa o pixelada»
+  C_cabeza_diminuta_80px.png         -> rechazada: «Resolución demasiado baja»
+  D_documento_no_es_ecografia.png    -> rechazada: «No es una ecografía» o «Ecografía no reconocida»
+  E_ovario_en_pantalla_obstetrica    -> rechazada: «Es una ecografía ginecológica»
+                                        (manda a «Masa ovárica» u «Ovario poliquístico»)
+  G_mioma_en_pantalla_obstetrica     -> rechazada: «Es una ecografía ginecológica»
+                                        (manda a «Mioma uterino»)
+  H_intraparto_en_pantalla_obstetrica -> rechazada: «Es una ecografía intraparto»
+                                        (manda a Partos → Partograma)
+
+Pestaña «Ecografía ginecológica»:
+  F_abdomen_en_pantalla_ginecologica -> rechazada: «Es una ecografía obstétrica»
+  I_ovario_en_opcion_mioma           -> con «Mioma uterino»: rechazada,
+                                        «Es una ecografía de ovario» (manda a «Masa ovárica»)
+  J_mioma_en_opcion_masa_ovarica     -> con «Masa ovárica»: rechazada,
+                                        «Es una ecografía de útero» (manda a «Mioma uterino»)
+
+Las imágenes 01 a 09 de la carpeta de arriba pasan el filtro en su pantalla y
+opción correctas (la 06 se analiza en Partos → Partograma).

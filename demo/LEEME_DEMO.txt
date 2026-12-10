@@ -1,0 +1,46 @@
+ARCHIVOS PARA LA DEMOSTRACIÓN — Fetal Medical Bolivia
+Imágenes reales de los conjuntos de PRUEBA (las redes no las vieron al entrenar).
+
+01_cabeza_fetal_HC18.png
+   Análisis CNN (IA) → Ecografía. Tamaño de píxel: 0.074836 mm. Circunferencia cefálica de referencia: 88,81 mm.
+02_torax_fetal.png
+   Análisis CNN (IA) → Ecografía → «Informe completo» (índice cardiotorácico).
+03_abdomen_fetal.png
+   Análisis CNN (IA) → Ecografía → «Informe completo». Tamaño de píxel: 0.1942 mm.
+04_femur_fetal.png
+   Análisis CNN (IA) → Ecografía → «Informe completo». Tamaño de píxel: 0.1119 mm.
+05_cerebro_ventriculomegalia.jpg
+   Análisis CNN (IA) → Ecografía → «Analizar» (cribado de anomalías cerebrales).
+06_intraparto_angulo_progresion.png
+   Partos → abrir un parto → pestaña Trabajo de parto → Registrar tacto → subir imagen y medir.
+07_ovario_teratoma.jpg
+   Análisis CNN (IA) → Ecografía ginecológica → Masa ovárica.
+08_mioma_uterino.jpg
+   Análisis CNN (IA) → Ecografía ginecológica → Mioma.
+09_ovario_poliquistico.jpg
+   Análisis CNN (IA) → Ecografía ginecológica → Ovario poliquístico.
+
+CARDIOTOCOGRAFÍA PATOLÓGICA (registro real, consenso de 3 obstetras)
+Análisis CNN (IA) → pestaña Cardiotocografía. Valores a ingresar:
+   Línea de base de la FCF (lpm) = 134
+   Aceleraciones (por segundo) = 0.001
+   Movimientos fetales (por segundo) = 0
+   Contracciones uterinas (por segundo) = 0.01
+   Desaceleraciones leves (por segundo) = 0.009
+   Desaceleraciones severas (por segundo) = 0
+   Desaceleraciones prolongadas (por segundo) = 0.002
+   Tiempo con variabilidad a corto plazo anormal (%) = 26
+   Variabilidad a corto plazo media (lpm) = 5.9
+   Tiempo con variabilidad a largo plazo anormal (%) = 0
+   Variabilidad a largo plazo media (lpm) = 0
+   Histograma: ancho (lpm) = 150
+   Histograma: mínimo (lpm) = 50
+   Histograma: máximo (lpm) = 200
+   Histograma: número de picos = 5
+   Histograma: número de ceros = 3
+   Histograma: moda (lpm) = 76
+   Histograma: media (lpm) = 107
+   Histograma: mediana (lpm) = 107
+   Histograma: varianza = 170
+   Histograma: tendencia (−1, 0, 1) = 0
+   Resultado esperado: «Patológica».
